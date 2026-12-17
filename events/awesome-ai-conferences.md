@@ -9,6 +9,8 @@ See also [Community Events](readme.md) and [Online Office Hours](../online/offic
 
 For more upcoming AI and agent-engineering conferences and open CFPs, see [AgentConfs](https://agentconfs.com).
 
+For a live calendar of upcoming AI conferences, local meetups, and side-event guides across 35 cities, see [Confs.ai](https://confs.ai/events/conferences).
+
 ## Archives
 
 * [2024](archives/2024.md)
